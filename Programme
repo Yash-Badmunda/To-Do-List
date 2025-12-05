@@ -1,0 +1,22 @@
+tasks = []
+
+while True:
+    action = input("Add/View/Exit: ").lower()
+
+    if action == "add":
+        t = input("Task: ")
+        tasks.append(t)
+        print("Added.")
+
+    elif action == "view":
+        if not tasks:
+            print("No tasks.")
+        else:
+            for i, x in enumerate(tasks, 1):
+                print(i, x)
+
+    elif action == "exit":
+        break
+
+    else:
+        print("Invalid")
